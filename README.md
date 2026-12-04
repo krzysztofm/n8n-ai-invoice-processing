@@ -14,6 +14,12 @@ An n8n workflow that extracts structured data from text-based PDF invoices using
 
 ## Architecture
 
+### n8n workflow screenshot
+
+![AI Invoice Processing workflow in n8n](screenshots/workflow.png)
+
+The screenshot shows the completed workflow, including the successful validation branch and the manual review branch.
+
 ```mermaid
 flowchart TD
   A[POST PDF] --> B[Extract text from PDF]
