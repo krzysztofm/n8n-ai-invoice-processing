@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+*.log
+*.dump
+*.sql.gz
+node_modules/
+.n8n/
+mysql_data/
+n8n_data/
+private/
+credentials*.json
+.DS_Store
+Thumbs.db
+# Only publish explicitly selected synthetic invoice fixtures.
+*.pdf
+!examples/invoice-invalid.pdf
+!examples/invoice-valid.pdf
+!examples/invoice-valid-de.pdf

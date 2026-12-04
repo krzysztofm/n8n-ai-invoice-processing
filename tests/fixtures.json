@@ -1,0 +1,209 @@
+[
+  {
+    "name": "invoice-invalid",
+    "valid": false,
+    "invoice": {
+      "invoice_number": "FV/TEST/12/2026/001",
+      "issue_date": "2026-12-04",
+      "sale_date": "2026-12-03",
+      "due_date": "2026-12-18",
+      "currency": "PLN",
+      "seller": {
+        "name": "FiktoSoft Test sp. z o.o.",
+        "address": "ul. Przykładowa 12, 20-001 Lublin",
+        "country_code": "PL",
+        "tax_id": "0000000001",
+        "email": "faktury@fiktosoft.example"
+      },
+      "buyer": {
+        "name": "DemoNova Test sp. z o.o.",
+        "address": "ul. Symulacyjna 8, 00-001 Warszawa",
+        "country_code": "PL",
+        "tax_id": "0000000002",
+        "email": "biuro@demonova.example"
+      },
+      "items": [
+        {
+          "description": "Integracja systemów API",
+          "quantity": 2,
+          "unit_price": 850,
+          "vat_rate": 23,
+          "vat_amount": null,
+          "net_amount": 1700,
+          "gross_amount": 2091.0,
+          "tax_treatment": "taxable"
+        },
+        {
+          "description": "Automatyzacja obiegu dokumentów",
+          "quantity": 1,
+          "unit_price": 1200,
+          "vat_rate": 23,
+          "vat_amount": null,
+          "net_amount": 1200,
+          "gross_amount": 1476.0,
+          "tax_treatment": "taxable"
+        },
+        {
+          "description": "Testy i dokumentacja techniczna",
+          "quantity": 3,
+          "unit_price": 150,
+          "vat_rate": 23,
+          "vat_amount": null,
+          "net_amount": 450,
+          "gross_amount": 553.5,
+          "tax_treatment": "taxable"
+        }
+      ],
+      "totals": {
+        "net": 3350,
+        "vat": 770.5,
+        "gross": 4120.5
+      },
+      "payment": {
+        "method": "przelew",
+        "bank_account": "00 0000 0000 0000 0000 0000 0000",
+        "bank_account_country_code": null,
+        "status": "nieopłacona",
+        "reference": "FV/TEST/12/2026/001"
+      }
+    }
+  },
+  {
+    "name": "invoice-valid",
+    "valid": true,
+    "invoice": {
+      "invoice_number": "FV/TEST/12/2026/002",
+      "issue_date": "2026-12-04",
+      "sale_date": "2026-12-03",
+      "due_date": "2026-12-18",
+      "currency": "PLN",
+      "seller": {
+        "name": "FiktoSoft Test sp. z o.o.",
+        "address": "ul. Przykładowa 12, 20-001 Lublin",
+        "country_code": "PL",
+        "tax_id": "1234509874",
+        "email": "faktury@fiktosoft.example"
+      },
+      "buyer": {
+        "name": "DemoNova Test sp. z o.o.",
+        "address": "ul. Symulacyjna 8, 00-001 Warszawa",
+        "country_code": "PL",
+        "tax_id": "5550001237",
+        "email": "biuro@demonova.example"
+      },
+      "items": [
+        {
+          "description": "Integracja systemów API",
+          "quantity": 2,
+          "unit_price": 850,
+          "vat_rate": 23,
+          "vat_amount": null,
+          "net_amount": 1700,
+          "gross_amount": 2091.0,
+          "tax_treatment": "taxable"
+        },
+        {
+          "description": "Automatyzacja obiegu dokumentów",
+          "quantity": 1,
+          "unit_price": 1200,
+          "vat_rate": 23,
+          "vat_amount": null,
+          "net_amount": 1200,
+          "gross_amount": 1476.0,
+          "tax_treatment": "taxable"
+        },
+        {
+          "description": "Testy i dokumentacja techniczna",
+          "quantity": 3,
+          "unit_price": 150,
+          "vat_rate": 23,
+          "vat_amount": null,
+          "net_amount": 450,
+          "gross_amount": 553.5,
+          "tax_treatment": "taxable"
+        }
+      ],
+      "totals": {
+        "net": 3350,
+        "vat": 770.5,
+        "gross": 4120.5
+      },
+      "payment": {
+        "method": "przelew",
+        "bank_account": "PL30109010140000000000123456",
+        "bank_account_country_code": "PL",
+        "status": "nieopłacona",
+        "reference": "FV/TEST/12/2026/002"
+      }
+    }
+  },
+  {
+    "name": "invoice-valid-de",
+    "valid": true,
+    "invoice": {
+      "invoice_number": "RE-TEST-2026-003",
+      "issue_date": "2026-12-04",
+      "sale_date": "2026-12-03",
+      "due_date": "2026-12-18",
+      "currency": "EUR",
+      "seller": {
+        "name": "FiktoNova Test GmbH",
+        "address": "Musterweg 12, 10115 Berlin, Deutschland",
+        "country_code": "DE",
+        "tax_id": "DE987654328",
+        "email": "rechnung@fiktonova.example"
+      },
+      "buyer": {
+        "name": "DemoWerk Test GmbH",
+        "address": "Beispielstraße 8, 80331 München, Deutschland",
+        "country_code": "DE",
+        "tax_id": "DE876543219",
+        "email": "buchhaltung@demowerk.example"
+      },
+      "items": [
+        {
+          "description": "API-Systemintegration",
+          "quantity": 2,
+          "unit_price": 420,
+          "vat_rate": 19,
+          "vat_amount": null,
+          "net_amount": 840,
+          "gross_amount": 999.6,
+          "tax_treatment": "taxable"
+        },
+        {
+          "description": "Workflow-Automatisierung",
+          "quantity": 1,
+          "unit_price": 680,
+          "vat_rate": 19,
+          "vat_amount": null,
+          "net_amount": 680,
+          "gross_amount": 809.2,
+          "tax_treatment": "taxable"
+        },
+        {
+          "description": "Tests und Dokumentation",
+          "quantity": 3,
+          "unit_price": 90,
+          "vat_rate": 19,
+          "vat_amount": null,
+          "net_amount": 270,
+          "gross_amount": 321.3,
+          "tax_treatment": "taxable"
+        }
+      ],
+      "totals": {
+        "net": 1790,
+        "vat": 340.1,
+        "gross": 2130.1
+      },
+      "payment": {
+        "method": "Überweisung",
+        "bank_account": "DE84000000009876543210",
+        "bank_account_country_code": "DE",
+        "status": "offen",
+        "reference": "RE-TEST-2026-003"
+      }
+    }
+  }
+]
